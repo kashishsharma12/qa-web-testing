@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Contact</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><div class="card">
+  <h2>Contact Us</h2>
+  <form id="contact-form" novalidate>
+    <label for="name">Name</label>
+    <input id="name" type="text"><span class="error" id="name-error"></span>
+
+    <label for="email">Email</label>
+    <input id="email" type="text"><span class="error" id="email-error"></span>
+
+    <label for="phone">Phone (10 digits)</label>
+    <input id="phone" type="text"><span class="error" id="phone-error"></span>
+
+    <label for="message">Message</label>
+    <textarea id="message" rows="4"></textarea><span class="error" id="message-error"></span>
+
+    <button type="submit" id="contact-btn">Send</button>
+  </form>
+  <p class="success" id="contact-success"></p>
+</div><script src="app.js"></script></body></html>
